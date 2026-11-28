@@ -1,0 +1,38 @@
+{
+  "chat.message": {
+    "channel": "private-chat.user.17",
+    "event": "chat.message",
+    "data": {
+      "conversation": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+      "seq": 42,
+      "id": "0193a2b5-31c2-7f08-a6d1-7e8f9a0b1c2d",
+      "author": "12"
+    }
+  },
+  "chat.cursor": {
+    "channel": "private-chat.user.12",
+    "event": "chat.cursor",
+    "data": {
+      "conversation": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+      "user": "23",
+      "delivered_seq": 42,
+      "read_seq": 41
+    }
+  },
+  "chat.conversation": {
+    "channel": "private-chat.user.12",
+    "event": "chat.conversation",
+    "data": {
+      "conversation": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+      "change": "updated"
+    }
+  },
+  "client-typing": {
+    "channel": "private-chat.conversation.01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+    "event": "client-typing",
+    "data": {
+      "user": "17",
+      "name": "Sam Lee"
+    }
+  }
+}

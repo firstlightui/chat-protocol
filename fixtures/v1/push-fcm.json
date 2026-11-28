@@ -1,0 +1,19 @@
+{
+  "message": {
+    "token": "<device token>",
+    "notification": {
+      "title": "Dinner",
+      "body": "Jo Park: On my way"
+    },
+    "android": {
+      "priority": "high",
+      "notification": {
+        "tag": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+        "channel_id": "firstlight_chat"
+      }
+    },
+    "data": {
+      "firstlight_chat": "{\"v\":1,\"conversation\":\"01JDZ7Y5W2K8D4F6H1M3N9P0QR\",\"seq\":42,\"id\":\"0193a2b5-31c2-7f08-a6d1-7e8f9a0b1c2d\"}"
+    }
+  }
+}

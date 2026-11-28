@@ -1,0 +1,94 @@
+{
+  "conversations": [
+    {
+      "id": "01JDZ9A1B2C3D4E5F6G7H8J9KM",
+      "kind": "direct",
+      "title": null,
+      "avatar_url": null,
+      "members": [
+        {
+          "user": "12",
+          "name": "Jo Park",
+          "avatar_url": "https://example.test/avatars/12.jpg",
+          "role": "member",
+          "delivered_seq": 7,
+          "read_seq": 5
+        },
+        {
+          "user": "17",
+          "name": "Sam Lee",
+          "avatar_url": "https://example.test/avatars/17.jpg",
+          "role": "member",
+          "delivered_seq": 7,
+          "read_seq": 7
+        }
+      ],
+      "last_seq": 7,
+      "last_message": {
+        "id": "0193a2b6-1b2c-7d3e-b4f5-6a7b8c9d0e1f",
+        "conversation": "01JDZ9A1B2C3D4E5F6G7H8J9KM",
+        "seq": 7,
+        "author": "17",
+        "body": "Call you after",
+        "attachments": [],
+        "sent_at": "2026-11-28T07:30:00.000Z",
+        "stored_at": "2026-11-28T07:30:00.233Z"
+      },
+      "unread": 2,
+      "muted_until": null,
+      "updated_at": "2026-11-28T07:30:00.233Z"
+    },
+    {
+      "id": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+      "kind": "group",
+      "title": "Dinner",
+      "avatar_url": null,
+      "members": [
+        {
+          "user": "12",
+          "name": "Jo Park",
+          "avatar_url": "https://example.test/avatars/12.jpg",
+          "role": "owner",
+          "delivered_seq": 42,
+          "read_seq": 42
+        },
+        {
+          "user": "17",
+          "name": "Sam Lee",
+          "avatar_url": "https://example.test/avatars/17.jpg",
+          "role": "member",
+          "delivered_seq": 42,
+          "read_seq": 42
+        },
+        {
+          "user": "23",
+          "name": "Alex Kim",
+          "avatar_url": "https://example.test/avatars/23.jpg",
+          "role": "member",
+          "delivered_seq": 42,
+          "read_seq": 41
+        }
+      ],
+      "last_seq": 42,
+      "last_message": {
+        "id": "0193a2b5-31c2-7f08-a6d1-7e8f9a0b1c2d",
+        "conversation": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+        "seq": 42,
+        "author": "12",
+        "body": "On my way",
+        "attachments": [],
+        "sent_at": "2026-11-28T08:06:00.000Z",
+        "stored_at": "2026-11-28T08:06:00.412Z"
+      },
+      "unread": 0,
+      "muted_until": null,
+      "updated_at": "2026-11-28T08:06:05.020Z"
+    }
+  ],
+  "removed": [
+    "01JDZ6C4E8G2J6M0Q4T8W2Y6A0"
+  ],
+  "cursor": "eyJ1IjoiMjAyNi0xMS0yOFQwODowNjowNS4wMjBaIn0",
+  "has_more": false,
+  "total_unread": 2
+}

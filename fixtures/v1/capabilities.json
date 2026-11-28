@@ -1,0 +1,9 @@
+{
+  "versions": [
+    1
+  ],
+  "body_max_length": 10000,
+  "attachments_per_message_max": 10,
+  "attachment_bytes_max": 26214400,
+  "messages_page_max": 500
+}

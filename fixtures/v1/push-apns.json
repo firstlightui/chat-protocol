@@ -1,0 +1,20 @@
+{
+  "aps": {
+    "alert": {
+      "title": "Dinner",
+      "subtitle": "Jo Park",
+      "body": "On my way"
+    },
+    "badge": 3,
+    "sound": "default",
+    "thread-id": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+    "category": "firstlight.chat.message",
+    "mutable-content": 1
+  },
+  "firstlight_chat": {
+    "v": 1,
+    "conversation": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+    "seq": 42,
+    "id": "0193a2b5-31c2-7f08-a6d1-7e8f9a0b1c2d"
+  }
+}

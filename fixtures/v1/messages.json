@@ -1,0 +1,55 @@
+{
+  "messages": [
+    {
+      "id": "0193a2b4-6f1e-7c3a-9d2e-5b8f0a1c2d3e",
+      "conversation": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+      "seq": 40,
+      "author": "17",
+      "body": "This is the place",
+      "attachments": [
+        {
+          "id": "01JDZ8M4Q3S7V2X9K0N5P6R1TB",
+          "kind": "image",
+          "name": "park.jpg",
+          "mime": "image/jpeg",
+          "size": 48213,
+          "width": 480,
+          "height": 320
+        }
+      ],
+      "sent_at": "2026-11-27T18:41:00.000Z",
+      "stored_at": "2026-11-27T18:41:00.412Z"
+    },
+    {
+      "id": "0193a2b5-0a7d-7e11-8c4f-2a9b3c4d5e6f",
+      "conversation": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+      "seq": 41,
+      "author": "23",
+      "body": "And the booking",
+      "attachments": [
+        {
+          "id": "01JDZ8N7T5V3W1X9Y2Z4A6B8CD",
+          "kind": "file",
+          "name": "Booking.pdf",
+          "mime": "application/pdf",
+          "size": 48213,
+          "width": null,
+          "height": null
+        }
+      ],
+      "sent_at": "2026-11-28T08:02:00.000Z",
+      "stored_at": "2026-11-28T08:02:00.180Z"
+    },
+    {
+      "id": "0193a2b5-31c2-7f08-a6d1-7e8f9a0b1c2d",
+      "conversation": "01JDZ7Y5W2K8D4F6H1M3N9P0QR",
+      "seq": 42,
+      "author": "12",
+      "body": "On my way",
+      "attachments": [],
+      "sent_at": "2026-11-28T08:06:00.000Z",
+      "stored_at": "2026-11-28T08:06:00.412Z"
+    }
+  ],
+  "has_more": false
+}
